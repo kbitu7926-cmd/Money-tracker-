@@ -2,7 +2,7 @@
 
 A mobile-first, zero-backend personal finance tracker built for students to record pocket money received and daily expenses in Indian Rupees (₹), understand spending categories, and stay on track toward a dated savings goal.
 
-**Live App:** https://kbitu7926-cmd.github.io/Pocket-money-tracker-/  
+**Live App:** https://kbitu7926-cmd.github.io/Money-tracker-/
 **Event:** IAIB 2026 — Screening Project (MoneyWise Problem Statement)
 
 ## Features Implemented
