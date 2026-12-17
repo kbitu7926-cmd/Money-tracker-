@@ -23,9 +23,9 @@ A mobile-first, zero-backend personal finance tracker built for students to reco
 
 ## Screenshots
 
-[./dashboard.jpg]
-[./chart.jpg]
-[./history.jpg]
+![Dashboard and Smart Alerts](./dashboard.jpg)
+![Spending Chart and MoneyWise Coach](./chart.jpg)
+![Filters and Saved History](./history.jpg)
 
 ## How to Run Locally
 1. Download `index.html` from this repository.
@@ -38,4 +38,3 @@ A mobile-first, zero-backend personal finance tracker built for students to reco
 - **Browser `localStorage`** for offline-friendly client-side persistence
 - **GitHub Pages** for free public hosting
 - **Gemini & Google AI Studio** for planning, code generation, debugging, and documentation
-- 
